@@ -1,0 +1,10 @@
+{
+  "domain": "cwa_opendata_weather",
+  "name": "CWA Opendata Weather",
+  "version": "1.0.0",
+  "codeowners": ["@jjjyen"],
+  "documentation": "https://github.com/jjjyen/cwa-opendata-weather",
+  "requirements": [],
+  "iot_class": "cloud_polling",
+  "config_flow": true
+}

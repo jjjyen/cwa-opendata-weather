@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "中央氣象署授權認證",
+        "description": "請輸入您的 CWA OpenData API Token。\n若無 Token，請至氣象署會員中心申請。",
+        "data": {
+          "api_token": "API Token"
+        }
+      },
+      "city": {
+        "title": "選擇縣市",
+        "description": "請選擇您所在的縣市。",
+        "data": {
+          "city": "縣市"
+        }
+      },
+      "district": {
+        "title": "選擇鄉鎮市區",
+        "description": "請選擇您所在的鄉鎮市區。",
+        "data": {
+          "district": "鄉鎮市區"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "此地點已經設定過了。"
+    }
+  }
+}
