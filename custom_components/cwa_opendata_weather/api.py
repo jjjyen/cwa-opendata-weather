@@ -70,7 +70,6 @@ class CWAOpenDataAPI:
                 ename = elem.get("elementName") or elem.get("ElementName")
                 if ename:
                     found_elements.append(ename)
-            _LOGGER.warning(f"[CWA DEBUG] API returned elements: {found_elements}")
 
             # 4. 建立元素對照表
             weather_elements = {}
@@ -164,10 +163,6 @@ class CWAOpenDataAPI:
                 max_t_raw = get_val_by_time("MaxT", start_time)
                 min_t_raw = get_val_by_time("MinT", start_time)
 
-                # [DEBUG]
-                if i == 0:
-                    _LOGGER.warning(f"[CWA DEBUG] Idx 0: T={temp_raw}, MaxT={max_t_raw}, MinT={min_t_raw}, PoP={pop_raw}")
-
                 # 數值轉換
                 temp = float(temp_raw) if (temp_raw and str(temp_raw).strip()) else 0
                 humidity = int(humidity_raw) if (humidity_raw and str(humidity_raw).strip()) else 0
@@ -219,4 +214,5 @@ class CWAOpenDataAPI:
 
         except Exception as e:
             _LOGGER.error(f"Failed to parse data: {e}")
+
             return None
