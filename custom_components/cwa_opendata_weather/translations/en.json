@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "CWA Authentication",
+        "description": "Please enter your CWA OpenData API Token.",
+        "data": {
+          "api_token": "API Token"
+        }
+      },
+      "city": {
+        "title": "Select City",
+        "description": "Select your county/city.",
+        "data": {
+          "city": "City"
+        }
+      },
+      "district": {
+        "title": "Select District",
+        "description": "Select your district/township.",
+        "data": {
+          "district": "District"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Location is already configured."
+    }
+  }
+}

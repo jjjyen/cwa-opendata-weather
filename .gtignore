@@ -1,0 +1,19 @@
+### Python ###
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+### macOS ###
+.DS_Store
+
+### Home Assistant ###
+# Configuration storage (sensitive data)
+.storage/
+# Dependency cache
+deps/
+# Database file (can be large and is recreated)
+home-assistant_v2.db
+# Log file (frequently changes and is recreated)
+home-assistant.log
+
