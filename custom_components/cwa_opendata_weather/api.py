@@ -64,14 +64,6 @@ class CWAOpenDataAPI:
                  _LOGGER.error(f"Cannot find weatherElement. keys found: {list(location.keys())}")
                  return None
 
-            # [DEBUG]
-            found_elements = []
-            for elem in weather_element_data:
-                ename = elem.get("elementName") or elem.get("ElementName")
-                if ename:
-                    found_elements.append(ename)
-            _LOGGER.warning(f"[CWA DEBUG] API returned elements: {found_elements}")
-
             # 4. 建立元素對照表
             weather_elements = {}
             element_mapping = {
@@ -163,10 +155,6 @@ class CWAOpenDataAPI:
                 pop_raw = get_val_by_time("PoP", start_time)
                 max_t_raw = get_val_by_time("MaxT", start_time)
                 min_t_raw = get_val_by_time("MinT", start_time)
-
-                # [DEBUG]
-                if i == 0:
-                    _LOGGER.warning(f"[CWA DEBUG] Idx 0: T={temp_raw}, MaxT={max_t_raw}, MinT={min_t_raw}, PoP={pop_raw}")
 
                 # 數值轉換
                 temp = float(temp_raw) if (temp_raw and str(temp_raw).strip()) else 0
