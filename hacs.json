@@ -1,7 +1,7 @@
 {
   "domain": "cwa_opendata_weather",
   "name": "CWA Opendata Weather",
-  "version": "1.0.0",
+  "version": "1.0.4",
   "codeowners": ["@jjjyen"],
   "documentation": "https://github.com/jjjyen/cwa-opendata-weather",
   "requirements": [],
